@@ -117,17 +117,22 @@
       "AlCalzone <d.griesel@gmx.net>"
     ],
     "license": "MIT",
+    "licenseInformation": {
+      "type": "free",
+      "license": "MIT"
+    },
+    "tier": 3,
     "platform": "Javascript/Node.js",
     "main": "build/main.js",
     "mode": "daemon",
     "icon": "tradfri.png",
     "enabled": false,
-    "extIcon": "https://raw.githubusercontent.com/AlCalzone/ioBroker.tradfri/master/admin/tradfri.png",
+    "extIcon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.tradfri/master/admin/tradfri.png",
     "keywords": [
       "ikea",
       "tradfri"
     ],
-    "readme": "https://github.com/AlCalzone/ioBroker.tradfri/blob/master/README.md",
+    "readme": "https://github.com/iobroker-community-adapters/ioBroker.tradfri/blob/master/README.md",
     "loglevel": "info",
     "type": "lighting",
     "connectionType": "local",
@@ -137,7 +142,12 @@
     "compact": true,
     "dependencies": [
       {
-        "js-controller": ">=2.0.0"
+        "js-controller": ">=6.0.11"
+      }
+    ],
+    "globalDependencies": [
+      {
+        "admin": ">=7.6.17"
       }
     ]
   },

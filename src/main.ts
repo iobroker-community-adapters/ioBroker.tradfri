@@ -1109,7 +1109,9 @@ function terminate(exitCode?: number, reason?: string) {
 	if (adapter && typeof adapter.terminate === "function") {
 		adapter.terminate(reason);
 	} else {
-		process.exit(exitCode);
+		// Don't kill the whole process (compact mode), just set the exit code
+		console.error(`Terminating: ${reason}`);
+		process.exitCode = exitCode;
 	}
 }
 
