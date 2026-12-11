@@ -1,18 +1,21 @@
 ![Logo](admin/tradfri.png)
 # ioBroker.tradfri
 
-![Build Status](https://action-badges.now.sh/AlCalzone/ioBroker.tradfri)
-[![Total alerts](https://img.shields.io/lgtm/alerts/g/AlCalzone/ioBroker.tradfri.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/AlCalzone/ioBroker.tradfri/alerts/)
+[![NPM version](https://img.shields.io/npm/v/iobroker.tradfri.svg)](https://www.npmjs.com/package/iobroker.tradfri)
+[![Downloads](https://img.shields.io/npm/dm/iobroker.tradfri.svg)](https://www.npmjs.com/package/iobroker.tradfri)
+[![Test and Release](https://github.com/iobroker-community-adapters/ioBroker.tradfri/actions/workflows/test-and-release.yml/badge.svg)](https://github.com/iobroker-community-adapters/ioBroker.tradfri/actions/workflows/test-and-release.yml)
 
 ![Number of Installations](http://iobroker.live/badges/tradfri-installed.svg) ![Number of Installations](http://iobroker.live/badges/tradfri-stable.svg)
 
 ## Requirements
 * Linux (e.g. Raspberry Pi) / OSX / Windows
-* NodeJS >= 12.x
+* NodeJS >= 22.x
+* js-controller >= 6.0.11
+* admin >= 7.6.17
 * Trådfri gateway
 
 ## Installation
-1. Install this adapter over the iobroker admin GUI or via `npm install iobroker.tradfri --production` 
+1. Install this adapter over the iobroker admin GUI
 1. In the ioBroker GUI, add an adapter instance. 
 1. Configure the instance by entering the IP/hostname of your gateway and the security code that can be found on the label at the bottom.
 
@@ -22,22 +25,6 @@ Make sure you install the most recent released version. If there are compilation
 ```
 apt-get -y install build-essential
 ```
-
-#### Windows:
-If you are running on older NodeJS versions (< 10), the installation may fail with the following error somewhere in the log:
-```
-Can't find Python executable "python", you can set the PYTHON env variable.
-```
-
-To solve it, open an administrative shell:
-1. Press the <kbd>&#8862;&nbsp;Windows</kbd> key
-2. Enter `cmd`, press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Enter</kbd>
-3. Confirm the UAC prompt
-and run the following command:
-```
-npm install --add-python-to-path --global windows-build-tools
-```
-This may take a while... afterwards the installation should succeed.
 
 ## Sending custom CoAP packets
 You can send custom CoAP packets from other adapters by using `sendTo`. Example from JavaScript:
@@ -71,6 +58,10 @@ The result object `ret` looks as follows:
 	Placeholder for next release:
 	### __WORK IN PROGRESS__
 -->
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Updated dependencies, Node.js >= 22, js-controller >= 6.0.11, admin >= 7.6.17 (#890)
+* (@GermanBluefox) Repository moved to iobroker-community-adapters (#890)
+
 ### 3.1.3 (2022-04-24)
 * Fix: support for Node.js 18
 
